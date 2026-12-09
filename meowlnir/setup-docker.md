@@ -16,7 +16,7 @@ arm64 images. `:latest` points at the latest commit, not the latest release.
 
 0. Create a directory for Meowlnir and cd into it: `mkdir meowlnir && cd meowlnir`.  
 1. Pull the docker image with `docker pull dock.mau.dev/maunium/meowlnir:<version>`.
-   Replace `<version>` with the version you want to run (e.g. `latest` or `v0.6.0`).
+   Replace `<version>` with the version you want to run (e.g. `latest` or `v26.11`).
 2. Follow the [configuration instructions](./config.md) to create a config file
    and registration.
    * To generate the example config using the `-e` flag mentioned in the docs,
