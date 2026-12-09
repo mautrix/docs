@@ -26,7 +26,7 @@ take action based on those).
 			"auto_unban": true,
 			"auto_suspend": true,
 			"name": "CME bans",
-			"room_id": "!fTjMjIzNKEsFlUIiru:neko.dev",
+			"room_id": "!BrwbW-iGpNC6h4OMMwoxhcx2taSRIyxbL-nRBi0mWNE",
 			"shortcode": "cme"
 		},
 		{
@@ -54,7 +54,7 @@ take action based on those).
 
 The aliases for the policy lists referenced above are:
 
-* [#community-moderation-effort-bl:neko.dev](https://matrix.to/#/#community-moderation-effort-bl:neko.dev)
+* [#community-moderation-effort-bl-v12:neko.dev](https://matrix.to/#/#community-moderation-effort-bl-v12:neko.dev)
 * [#huginn-muminn-active-threats:feline.support](https://matrix.to/#/#huginn-muminn-active-threats:feline.support)
 * [#matrix-org-coc-bl:matrix.org](https://matrix.to/#/#matrix-org-coc-bl:matrix.org)
 * [#matrix-org-hs-tos-bl:matrix.org](https://matrix.to/#/#matrix-org-hs-tos-bl:matrix.org)
