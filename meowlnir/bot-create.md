@@ -7,10 +7,12 @@ create bots.
 
 Currently existing endpoints:
 
-* `GET /_meowlnir/v1/bots` - List all bots
-* `PUT /_meowlnir/v1/bot/{localpart}` - Create a bot
-* `POST /_meowlnir/v1/bot/{localpart}/verify` - Cross-sign a bot's device
-* `PUT /_meowlnir/v1/management_room/{roomID}` - Define a room as a management room
+* `GET /_meowlnir/v1/bots` - List all bots.
+* `PUT /_meowlnir/v1/bot/{localpart}` - Create a bot.
+* `DELETE /_meowlnir/v1/bot/{localpart}` - Delete a previously created bot. All management rooms must be deleted first.
+* `POST /_meowlnir/v1/bot/{localpart}/verify` - Cross-sign a bot's device.
+* `PUT /_meowlnir/v1/management_room/{roomID}` - Define a room as a management room.
+* `DELETE /_meowlnir/v1/management_room/{roomID}` - Unmark a room that was previously marked as a management room.
 
 There will be a CLI and/or web UI later, but for now, you can use curl:
 
@@ -47,7 +49,7 @@ Finally, you need to define a management room. Create the room normally, get
 the room ID and run:
 
 ```shell
-curl -H "$AUTH" -X PUT 'https://meowlnir.example.com/_meowlnir/v1/management_room/!randomroomid:example.com' -d '{"bot_username": "abuse"}'
+curl -H "$AUTH" -X PUT 'https://meowlnir.example.com/_meowlnir/v1/management_room/!roomid' -d '{"bot_username": "abuse"}'
 ```
 
 After defining the room, you can invite the bot, and it should accept the invite
