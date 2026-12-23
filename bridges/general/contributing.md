@@ -8,6 +8,7 @@ room linked in the project readme and briefly explain your plan to confirm that
 it makes sense and is wanted. Failure to do so may result the PRs in being
 ignored and/or closed without further comment. The Matrix room is also preferred
 in case discussion about the contribution beyond basic code review is necessary.
+Note that the existence of an open issue does not imply that a change is wanted.
 
 Updating the changelog file is not necessary when making a pull request. That
 will be done separately when a release is being made.
