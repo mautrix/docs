@@ -26,7 +26,8 @@ You can also log in by logging in manually and providing the access token to
 the bridge.
 
 1. Log in to Discord in a browser. A private window is recommended so you can
-   easily make the browser forget the token without invalidating it.
+   easily make the browser forget the token without invalidating it. You may
+   have to use Chrome, as that's what the bridge identifies as.
 2. Press <kbd>F12</kbd> (or <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> on Mac)
    to open developer tools.
 3. Select the "Network" tab and filter for `api`.
@@ -34,6 +35,7 @@ the bridge.
 5. Pick any successful request (e.g. the `library` request). Scroll down to
    "Request Headers" and find the `Authorization` header. Right-click the entry
    and choose copy value.
+6. Close the Discord tab to ensure the token isn't being used in two places at once.
 7. Send `login-token user <token>` to the bot
    (replacing `<token>` with the copied value).
 8. (Close the private window)
