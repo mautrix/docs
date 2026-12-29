@@ -15,3 +15,4 @@
   - [Report interception](./report-interception.md)
 - [Creating bots](./bot-create.md)
 - [Configuring bots](./bot-config.md)
+  - [Configuring protections](./protections.md)
